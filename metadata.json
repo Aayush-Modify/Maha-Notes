@@ -1,0 +1,7 @@
+{
+  "name": "MahaNotes - Maharashtra Board Study Marketplace",
+  "description": "A marketplace for handwritten Maharashtra State Board notes for classes 5-12, featuring an AI study assistant and a platform for creators to sell their work.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
